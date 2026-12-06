@@ -15,6 +15,12 @@ Los cometarios no se compilan, para realizar comentarios de una línea se utiliz
 -  Var : manera para declarar variables de manera implícita , automáticamente entiende el tipo de variable.
 - Cuando se declara un numero decimal y se guarda en un tipo de dato float se debe utilizar la letra f , ejemplo: floar = 32.5f .
 - Cuando se declara un numero decimal y se guarda en un tipo de dato decimal se debe utilizar la letra m , ejemplo: floar = 32.5m .
+- cosnt: Permite declarar constantes en C#, nunca cambien en el tiempo son inmutables.
+- null : Para poder declarar valoes nulos se coloca "?", ejemplo int?.
+- parse : permite trasformas el tipo de dato a otro.
+- El signo "!" afirma en una opereacion que no va llegar u  valor nulo , ejemplo parse.int(ejmeplo!)
+- El signo "$" permite concatenar valores usando {}
+- continue : permite continuar con el programa , esto funciona cuando tenemos una excepción para continuar con el programa sin que guarde los resultados anteriores. 
 
 ## Tipo de datos en C Sharp 
 ### Variables declarados por valor
@@ -33,6 +39,31 @@ Se indica el espacio de memoria por referencia a donde se debe llegar.
 - object
 - String : Guarda cadenas de texto.
 - dynamic
+
+## Operadores Matemáticos
+- Suma +
+- Resta -
+- Multiplicación *
+- División /
+## operadores Asignacion
+- =
+- += permite realizar la suma
+- -= permite restar
+- *= permite mutiplicar
+- /= permite dividir
+## condicionales y bucles 
+- if y else : Permite validar si una condicion cumple o no.
+- Switch : permite tener varias casos, según lo nesecitamos en el programa
+- for : permite realizar un bucle segun las veces que nesecitamos.
+- while
+- do while
+
+## Excepciones 
+Error que ocurre dentro del programa con la excepción podemos capturar el error y validar que sucede.
+- try {} : acá se puede evaluar una operación que esta sucediendo.
+- catch {Exeptio}: captura el error que se produce en la operación que se esta realizando.
+- 
+  
 
 
 
