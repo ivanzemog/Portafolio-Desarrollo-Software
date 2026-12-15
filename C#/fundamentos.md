@@ -71,7 +71,9 @@ los metodos pueden tener un valor por defecto en los parametros , ejemplo void s
 los parámetros por referencia es cuando esperamos que el método nos devuelva un valor , para declarar la variable de salida colocamos la palabra "out" en le método  y declaramos la variable cuando invocamos el método para esperar lo que devuelve el método. 
 Los métodos se declaran en mayúsculas. 
 ## Metodos return value (Devuelven valor) 
-Con la palabra "return"
+Con la palabra "return" devuelve lo que tiene el método. 
+## Tuplas 
+permite almacenar varios elementos de manera ordenada y valores unicos.
 
   
 
